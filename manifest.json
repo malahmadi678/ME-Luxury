@@ -1,0 +1,13 @@
+{
+  "id": "./",
+  "name": "ME Luxury",
+  "short_name": "ME",
+  "description": "Luxury Fashion & Accessories",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#080808",
+  "theme_color": "#D4AF37",
+  "orientation": "portrait",
+  "lang": "en"
+}
