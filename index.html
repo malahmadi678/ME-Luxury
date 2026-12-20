@@ -4,7 +4,17 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>ME Luxury</title>
+<link rel="manifest" href="./manifest.json">
+<meta name="theme-color" content="#080808">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="ME Luxury">
+<link rel="apple-touch-icon" href="./18A73EEB-6B06-4AB5-BDBA-66266FC9485F.png">
 
+<script>
+if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.register("./sw.js");
+}
+</script>
 <style>
 * {
     box-sizing: border-box;
