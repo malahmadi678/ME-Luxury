@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ME Luxury</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #080808;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+header {
+    padding: 22px;
+    border-bottom: 1px solid #29251b;
+    color: #D4AF37;
+    font-size: 25px;
+    letter-spacing: 8px;
+}
+
+.hero {
+    padding: 70px 20px;
+    background: radial-gradient(
+        ellipse at center,
+        #252015,
+        #080808 75%
+    );
+}
+
+.logo {
+    font-size: 100px;
+    font-weight: 300;
+    letter-spacing: -8px;
+    background: linear-gradient(
+        135deg,
+        #99701c,
+        #ffe59a,
+        #D4AF37,
+        #99701c
+    );
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.subtitle {
+    color: #D4AF37;
+    font-size: 12px;
+    letter-spacing: 5px;
+}
+
+h1 {
+    font-family: Georgia, serif;
+    font-weight: normal;
+    font-size: 32px;
+}
+
+p {
+    color: #aaaaaa;
+    line-height: 1.6;
+}
+
+button {
+    background: #D4AF37;
+    color: #080808;
+    border: none;
+    padding: 16px 35px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    letter-spacing: 2px;
+}
+
+.categories {
+    padding: 25px 20px 110px;
+}
+
+h2 {
+    color: #D4AF37;
+    font-family: Georgia, serif;
+    font-weight: normal;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+.card {
+    background: #141414;
+    border: 1px solid #594923;
+    padding: 35px 10px;
+    color: #D4AF37;
+    cursor: pointer;
+}
+
+nav {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    background: #101010;
+    border-top: 1px solid #D4AF37;
+    display: flex;
+    justify-content: space-around;
+    padding: 20px 5px;
+    padding-bottom: max(20px, env(safe-area-inset-bottom));
+}
+
+nav a {
+    color: #D4AF37;
+    text-decoration: none;
+    font-size: 12px;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+</style>
+</head>
+
+<body>
+
+<header>ME</header>
+
+<section class="hero">
+
+    <div class="logo">ME</div>
+
+    <div class="subtitle">LUXURY</div>
+
+    <h1>Luxury Meets Elegance</h1>
+
+    <p>Discover a world of timeless fashion.</p>
+
+    <button onclick="document.getElementById('shop').scrollIntoView()">
+        EXPLORE NOW
+    </button>
+
+</section>
+
+<section class="categories" id="shop">
+
+    <h2>Our Collections</h2>
+
+    <div class="grid">
+
+        <div class="card" onclick="openCategory('Men')">
+            MEN
+        </div>
+
+        <div class="card" onclick="openCategory('Women')">
+            WOMEN
+        </div>
+
+        <div class="card" onclick="openCategory('Shoes')">
+            SHOES
+        </div>
+
+        <div class="card" onclick="openCategory('Perfumes')">
+            PERFUMES
+        </div>
+
+        <div class="card" onclick="openCategory('Watches')">
+            WATCHES
+        </div>
+
+        <div class="card" onclick="openCategory('Bags')">
+            BAGS
+        </div>
+
+    </div>
+
+</section>
+
+<nav>
+    <a href="#">HOME</a>
+    <a href="#shop">SHOP</a>
+    <a href="#" onclick="alert('Coming soon'); return false;">FAVORITES</a>
+    <a href="#" onclick="alert('Your bag is empty'); return false;">BAG</a>
+    <a href="#" onclick="alert('Coming soon'); return false;">ACCOUNT</a>
+</nav>
+
+<script>
+function openCategory(category) {
+    alert(category + ' collection - Coming soon');
+}
+</script>
+
+</body>
+</html>
